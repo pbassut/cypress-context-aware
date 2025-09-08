@@ -1,0 +1,57 @@
+{
+  "name": "cypress-context-aware",
+  "version": "1.0.0",
+  "description": "A context-aware command system for Cypress that enables component-based test interactions",
+  "main": "src/index.js",
+  "type": "module",
+  "files": [
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "cypress",
+    "testing",
+    "e2e",
+    "context-aware",
+    "commands",
+    "component-testing",
+    "page-object-model",
+    "test-automation"
+  ],
+  "author": {
+    "name": "Patrick Bassut",
+    "email": "patrickbassut@hotmail.com",
+    "url": "https://github.com/pbassut"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pbassut/cypress-context-aware.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pbassut/cypress-context-aware/issues"
+  },
+  "homepage": "https://github.com/pbassut/cypress-context-aware#readme",
+  "peerDependencies": {
+    "cypress": "^12.0.0 || ^13.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "test": "echo \"Tests run via cypress in consuming projects\"",
+    "prepublishOnly": "echo \"Ready to publish cypress-context-aware\""
+  },
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "require": "./src/index.js"
+    },
+    "./helpers": {
+      "import": "./src/helpers/utils.js",
+      "require": "./src/helpers/utils.js"
+    }
+  }
+}
